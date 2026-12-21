@@ -1,0 +1,12 @@
+{
+  "scheme": "AICTE Pragati",
+  "verified": false,
+  "note": "Draft example. Incomplete; check every condition against official guidelines.",
+  "rules": [
+    {"field": "gender", "op": "eq", "value": "female"},
+    {"field": "aicte_approved_institute", "op": "eq", "value": true},
+    {"field": "admission", "op": "in", "value": ["first_year", "lateral_second_year"]},
+    {"field": "family_income", "op": "lte", "value": 800000},
+    {"field": "girls_in_family_availing", "op": "lte", "value": 2}
+  ]
+}
