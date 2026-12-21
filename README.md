@@ -71,7 +71,7 @@ flowchart LR
   D --> B[OpenCV blur check]
   D --> O[PaddleOCR]
   O --> K[Keyword rules]
-  E --> P[(PostgreSQL)]
+  E --> P[(MySQL)]
   A --> P
 ```
 
@@ -135,7 +135,7 @@ erDiagram
 |---|---|
 | Frontend | React (Next.js) |
 | Backend | Python, FastAPI |
-| Database | PostgreSQL |
+| Database | MySQL |
 | OCR and images | PaddleOCR, OpenCV |
 | Search | multilingual-E5 |
 | Language model | To be chosen (stretch) |
